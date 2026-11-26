@@ -1,8 +1,8 @@
 # HomeLedger — Household Budget Site
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2e7d4f)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![repo](https://img.shields.io/badge/repo-best--household--budget--site--20261126--1457--v3-1d4d33)](https://github.com/wahyunp26-source/best-household-budget-site-20261126-1457-v3)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/wahyunp26-source/best-household-budget-site-20261126-1457-v3/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/wahyunp26-source/best-household-budget-site-20261126-1457-v3/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
 A working household budget site for the Rivera household, November 2026 — built for the
 [make.fun bounty](https://make.fun/bounty/best-household-budget-site-20261126-1457).
